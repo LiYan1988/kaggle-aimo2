@@ -1,7 +1,7 @@
 # AIMO Progress Prize 2
 
 - Competition: https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-2
-- Reading: `../AIMO_2_top_solutions.md`, `/home/b81imd/learning/Notes/work/kaggle/aimo-sota-roadmap.md`
+- Reading: `top-solutions.md`, `/home/b81imd/learning/Notes/work/kaggle/aimo-sota-roadmap.md`
 
 ## Data
 
