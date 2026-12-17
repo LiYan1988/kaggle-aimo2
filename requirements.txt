@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+transformers
+ipykernel
+ipython
+jupyterlab
+kaggle
+pylatexenc
+truststore
+six
+sentence-transformers
+datasets
